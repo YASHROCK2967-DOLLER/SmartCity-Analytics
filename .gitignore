@@ -1,0 +1,17 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+application_default_credentials.json
+*service-account*.json
+*credentials*.json
+.streamlit/secrets.toml
+*.log
+
+# Generated traffic output files
+data/live_traffic_predictions.csv
+data/ml_traffic_predictions.csv
+data/processed_traffic.csv
