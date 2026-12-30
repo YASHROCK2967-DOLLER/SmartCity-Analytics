@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+joblib
+streamlit
+google-cloud-bigquery
+db-dtypes
+streamlit-autorefresh
+folium
+streamlit-folium
+requests
